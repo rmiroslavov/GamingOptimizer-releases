@@ -120,6 +120,14 @@ of unsaved work. Windows, antivirus, anti-cheat, the game and its launcher are n
 - Settings, logs and backups are in `%LOCALAPPDATA%\GamingOptimizer`. The app sends no data. It contacts GitHub only
   when you click **Check for Updates** or install one.
 
+## Support the project
+
+Gaming Optimizer is free, and every function works without paying. If it helps you, you can support its development:
+
+**[Donate on Ko-fi](https://ko-fi.com/rmiroslavov)** by card or PayPal. You do not need an account there.
+
+Reports about how it works on your laptop help just as much.
+
 ## License
 
 Free to use, see [LICENSE.txt](LICENSE.txt). Parts made by others are listed in [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
