@@ -1,0 +1,35 @@
+GAMING OPTIMIZER LICENSE
+
+Copyright (c) 2026 rmiroslavov. All rights reserved.
+
+By installing or using Gaming Optimizer ("the app") you agree to these terms. If you do not agree, do not use it.
+
+1. What you may do
+   You may use the app free of charge, on any number of PCs, privately and at work.
+
+2. What you may not do
+   You may not sell or rent the app, publish changed versions of it, offer it for download elsewhere, or remove notices
+   about copyright. Please link to the official releases page instead, so that everybody gets the genuine files.
+   You may not reverse engineer, decompile or disassemble the app, except where the law gives you that right.
+
+3. Parts made by others
+   The app contains parts made by others. They are listed in THIRD-PARTY-NOTICES.txt, and their own licenses apply to
+   them. Nothing in this license limits the rights those licenses give you. The parts from Microsoft that are under the
+   Microsoft .NET Library license or the Windows SDK license may only be used as part of this app. Their terms, including
+   Microsoft's exclusions of warranty and liability, also apply to you.
+
+4. What the app changes
+   The app changes settings of Windows, drivers, games and the laptop's fans when you ask it to. It records original
+   values so that they can be restored, but you should have a backup of anything that matters to you.
+
+5. No warranty
+   The app is provided "as is", without warranty of any kind, express or implied, including fitness for a particular
+   purpose.
+
+6. Liability
+   As far as the law allows, the author is not liable for damage that results from using the app or from not being able to
+   use it, such as lost data, lost profit or damaged hardware. Liability that the law does not allow to be excluded, for
+   example for intent, stays as it is.
+
+7. End
+   This license ends if you break its terms. You must then delete the app.
