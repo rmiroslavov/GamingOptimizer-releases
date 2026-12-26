@@ -6,7 +6,7 @@ Gaming Optimizer contains the parts listed here. Their licenses follow below.
   WPF-UI 3                                          MIT
   Fluent System Icons (inside WPF-UI)               MIT
   CommunityToolkit.Mvvm 8                           MIT
-  Serilog 4, Serilog.Sinks.File 6                   Apache License 2.0
+  Serilog 4, Serilog.Sinks.File 8                   Apache License 2.0
   System.Management 10                              MIT
   .NET 10 and Windows Desktop runtime               MIT, except for:
     coreclr.dll, PresentationNative_cor3.dll,
