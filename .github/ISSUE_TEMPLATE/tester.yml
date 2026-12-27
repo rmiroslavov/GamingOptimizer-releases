@@ -1,0 +1,63 @@
+name: How does it work on your PC?
+description: For everybody who tried the app on another laptop or graphics card. Good news helps as much as bad news.
+title: "[Tested] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you! If you opened this from the app, the first four answers are filled in. Everything here is public, so please leave out your name and serial numbers.
+  - type: input
+    id: pc
+    attributes:
+      label: Your PC
+      description: Brand and model of the laptop, or "Desktop PC".
+      placeholder: ASUS ROG Strix G16 (2025)
+    validations:
+      required: true
+  - type: input
+    id: graphics
+    attributes:
+      label: Graphics card
+      placeholder: AMD Radeon RX 7800 XT
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version of the app
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Version of Windows
+  - type: checkboxes
+    id: works
+    attributes:
+      label: What works?
+      options:
+        - label: Temperatures on the Dashboard look right
+        - label: Fan speeds are shown and look right
+        - label: Quiet, Balanced and Performance change how the laptop behaves
+        - label: The app noticed my game by itself
+        - label: The report after the game shows frames per second
+        - label: Everything went back to normal after the game
+  - type: dropdown
+    id: modes
+    attributes:
+      label: Could you hear or see a difference between Quiet and Performance?
+      options:
+        - "Yes"
+        - "No"
+        - I did not try it
+  - type: textarea
+    id: notes
+    attributes:
+      label: What did not work, or what is missing?
+      description: The name of the game helps. You find logs on the Settings page of the app under "Logs Folder". Look through them before you attach them, they contain paths with your user name.
+  - type: checkboxes
+    id: tester
+    attributes:
+      label: Trying new versions
+      options:
+        - label: You may ask me to try a version made for my model
